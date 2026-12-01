@@ -1142,6 +1142,34 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 5915181500384789043, guid: dfb94004d17ae7d4d89e4644d3901bef, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.80697525
+      objectReference: {fileID: 0}
+    - target: {fileID: 5915181500384789043, guid: dfb94004d17ae7d4d89e4644d3901bef, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.7998564
+      objectReference: {fileID: 0}
+    - target: {fileID: 5915181500384789043, guid: dfb94004d17ae7d4d89e4644d3901bef, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.79985666
+      objectReference: {fileID: 0}
+    - target: {fileID: 5915181500384789043, guid: dfb94004d17ae7d4d89e4644d3901bef, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.30138
+      objectReference: {fileID: 0}
+    - target: {fileID: 5915181500384789043, guid: dfb94004d17ae7d4d89e4644d3901bef, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.44602
+      objectReference: {fileID: 0}
+    - target: {fileID: 5915181500384789043, guid: dfb94004d17ae7d4d89e4644d3901bef, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.018753
+      objectReference: {fileID: 0}
+    - target: {fileID: 8934467101159093267, guid: dfb94004d17ae7d4d89e4644d3901bef, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4605,6 +4633,30 @@ PrefabInstance:
     - target: {fileID: 4821999662119035408, guid: dfb94004d17ae7d4d89e4644d3901bef, type: 3}
       propertyPath: m_Layer
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5915181500384789043, guid: dfb94004d17ae7d4d89e4644d3901bef, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.87978977
+      objectReference: {fileID: 0}
+    - target: {fileID: 5915181500384789043, guid: dfb94004d17ae7d4d89e4644d3901bef, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.87978977
+      objectReference: {fileID: 0}
+    - target: {fileID: 5915181500384789043, guid: dfb94004d17ae7d4d89e4644d3901bef, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.88762015
+      objectReference: {fileID: 0}
+    - target: {fileID: 5915181500384789043, guid: dfb94004d17ae7d4d89e4644d3901bef, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.21
+      objectReference: {fileID: 0}
+    - target: {fileID: 5915181500384789043, guid: dfb94004d17ae7d4d89e4644d3901bef, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.64
+      objectReference: {fileID: 0}
+    - target: {fileID: 5915181500384789043, guid: dfb94004d17ae7d4d89e4644d3901bef, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.07
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
